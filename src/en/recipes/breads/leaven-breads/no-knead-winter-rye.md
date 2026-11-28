@@ -17,29 +17,32 @@ temperatures. Expect a low loaf with a crackled top.
 
 === "Directions"
 
-    1. **Build 1st leaven.** Mix starter, water and rye flour until no dry flour
-        remains. Cover and ferment at room temperature until ripe.
-    2. **Build 2nd leaven.** Break up 1st leaven in warm water until no lumps
-        remain, then stir in rye flour. Cover bowl and wrap in a towel to hold
-        heat. Ferment 4-6 hours at room temperature until domed and starting to
-        collapse.
-    3. **Soak flax.** Stir flaxseed, boiling water and salt together. Cover and rest
-        until mixing.
-    4. **Mix.** Stir warm water, salt, brown sugar, caraway and flax soaker together
-        until salt dissolves. Add 2nd leaven and mix well. Add rye flour last and
-        mix to a sticky paste until no dry flour remains.
+    1. **[Day 1] Build 1st leaven.** Mix starter, water and rye flour until no dry
+        flour remains. Cover and ferment at room temperature until ripe.
+    2. **[Day 2] Build 2nd leaven.** Break up 1st leaven in warm water until no
+        lumps remain, then stir in rye flour. Cover bowl and wrap in a towel to
+        hold heat. Ferment 4-6 hours at room temperature until domed and starting
+        to collapse.
+    3. **[Day 2] Soak flax.** Stir flaxseed, boiling water and salt together. Cover
+        and rest until mixing.
+    4. **[Day 3 06:00] Mix.** Stir warm water, salt, brown sugar, caraway and flax
+        soaker together until salt dissolves. Add 2nd leaven and mix well. Add rye
+        flour last and mix to a sticky paste until no dry flour remains.
     5. **Pan dough.** Crumple a large sheet of parchment, flatten it, and line a
-        bowl with it. Scrape dough straight from mixing bowl into lined bowl with a
-        wet spatula or dough scraper. Don't shape by hand. Smooth top with wet
+        bowl with it. Scrape dough straight from mixing bowl into lined bowl with
+        a wet spatula or dough scraper. Don't shape by hand. Smooth top with wet
         spatula and dust well with rye flour.
     6. **Proof.** Cover and proof 4-5 hours at room temperature until first cracks
         open on surface. In the last hour, preheat oven and cast iron stock pot,
         lid on, to 200ºC (390ºF), fan off.
-    7. **Bake.** Lift loaf out of bowl by the parchment and lower it into hot pot,
-        parchment and all. Bake 30 minutes covered, then 20 minutes uncovered until
-        core is above 94ºC (200ºF).
-    8. **Cool.** Set loaf on a wire rack. Wrap loaf in a towel and rest overnight
-        before slicing, ideally at least 12 hours.
+    7. **[Day 3 10:00] Preheat dutch oven** with its lid to 250ºC (482ºF) at least
+        45 minutes.
+    8. **[Day 3 11:00] Bake.** Lift loaf out of bowl by the parchment and lower it
+        into dutch oven, parchment and all. Bake 30 minutes covered, then 20
+        minutes uncovered until core is above 94ºC (200ºF).
+    9. **[Day 3 12:00] Cool.** Set loaf on a wire rack. Wrap loaf in a towel and
+        rest overnight before slicing, ideally at least 12 hours.
+    10. **[Day 4] Serve.**
 
     !!! warning "Do not use your hands; the dough is too sticky"
 
