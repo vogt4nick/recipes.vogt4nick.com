@@ -2,14 +2,14 @@
 
     - 5 g Neutral Oil
     - Spice Blend
-        - 3/4 t Sweet Paprika
-        - 1/2 t Turmeric, ground
-        - 1/4 t Coriander, ground
-        - 1/4 t Onion Powder
-        - 1/8 t Cumin, ground
-        - 1/8 t Fenugreek, ground
-        - 1/8 t Ginger, ground
-        - 1/8 t Dried Cayenne Pepper, ground
+        - 1/2 T Sweet Paprika
+        - 1 t Turmeric, ground
+        - 1/2 t Coriander, ground
+        - 1/2 t Onion Powder
+        - 1/4 t Cumin, ground
+        - 1/4 t Fenugreek, ground
+        - 1/4 t Ginger, ground
+        - 1/4 t Dried Cayenne Pepper, ground
         - 1/8 t Mustard Powder
         - 1/8 t Clove, ground
     - 5 g Worcestershire Sauce
@@ -18,7 +18,7 @@
 
     !!! info "Yields approx 250 g."
 
-    !!! tip "The spice blend should be about 2% of the batch by weight."
+    !!! tip "The spice blend should be about 5% of the batch by weight."
 
 === "Directions"
 
