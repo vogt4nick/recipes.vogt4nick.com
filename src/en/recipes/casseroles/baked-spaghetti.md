@@ -8,7 +8,7 @@ tags:
 
     - Sauce
         - 500 g Tomatoes, peeled and chopped
-        - 250 g [Tomato Sauce](../sauces/tomato-sauce/index.md)
+        - 250 g [Tomato Sauce](../sauces/tomato/index.md)
         - 1/2 t Medium-Grain Salt
         - 1/4 t Black Peppercorn, ground
         - 1/4 t Dried Oregano Leaves

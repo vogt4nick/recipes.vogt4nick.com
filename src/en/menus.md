@@ -44,7 +44,7 @@
 - [Biscuits](recipes/breads/quick-breads/drop-biscuits.md) and mushroom gravy
 - [Egg salad sandwiches](recipes/sandwiches/japanese-style-egg-salad-sandwiches.md)
     with
-    [Kewpie-style mayonnaise](recipes/sauces/hollandaise/mayonnaise/kewpie-style-mayonnaise.md)
+    [Kewpie-style mayonnaise](recipes/sauces/emulsions/mayonnaise/kewpie-style-mayonnaise.md)
 
 ---
 
@@ -90,7 +90,7 @@
 - [Tuna noodle casserole](recipes/casseroles/tuna-noodle-casserole.md)
 - [Egg salad sandwiches](recipes/sandwiches/japanese-style-egg-salad-sandwiches.md)
     with
-    [Kewpie-style mayonnaise](recipes/sauces/hollandaise/mayonnaise/kewpie-style-mayonnaise.md)
+    [Kewpie-style mayonnaise](recipes/sauces/emulsions/mayonnaise/kewpie-style-mayonnaise.md)
 - [Soy noodles](recipes/noodles/soy-noodles.md)
 
 ## When nothing sounds good

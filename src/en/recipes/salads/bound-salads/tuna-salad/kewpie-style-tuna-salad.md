@@ -8,7 +8,7 @@ tags:
 === "Ingredients"
 
     - 50 g
-        [Kewpie-Style Vinaigrette](../../../sauces/vinaigrette/mustard-based/kewpie-style-vinaigrette.md)
+        [Kewpie-Style Vinaigrette](../../../sauces/vinaigrettes/kewpie-style-vinaigrette.md)
     - 2 t Dried Dill Leaves
     - 1/4 t Dried Marjoram Leaves
     - 1/4 t Dried Oregano Leaves

@@ -1,7 +1,7 @@
 === "Ingredients"
 
     - 2 slices White Bread
-    - 10 g [Tartar Sauce](../sauces/hollandaise/mayonnaise/tartar-sauce.md)
+    - 10 g [Tartar Sauce](../sauces/emulsions/mayonnaise/tartar-sauce.md)
     - Fish Sticks
     - Ketchup
     - Hot Sauce

@@ -9,7 +9,7 @@ tags:
 
     - 150 g Canned Tuna, drained
     - Dressing
-        - 30 g [Mayonnaise](../../../sauces/hollandaise/mayonnaise/index.md) or Oil
+        - 30 g [Mayonnaise](../../../sauces/emulsions/mayonnaise/index.md) or Oil
         - 1 T Lemon Juice
         - 1 t Dijon Mustard
         - 1/2 t Kosher Salt

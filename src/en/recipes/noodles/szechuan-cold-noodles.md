@@ -13,7 +13,7 @@ tags:
         - 10 g White Sugar
         - 10 g Vinegar
         - 5 g Sesame Oil
-        - 5 g [Tahini Paste](../sauces/tahini-paste.md)
+        - 5 g [Tahini Paste](../seasonings/pastes/tahini-paste.md)
         - 2 Garlic Cloves, minced
         - 1/4 t Medium-Grain Salt
     - Garnish
@@ -24,7 +24,7 @@ tags:
 
     ??? tip "Substitute these sauces for seasonings"
 
-        - [Garlic Peanut Sauce](../sauces/thai-sauces/garlic-peanut-sauce.md)
+        - [Garlic Peanut Sauce](../sauces/dipping/garlic-peanut-sauce.md)
 
 === "Directions"
 

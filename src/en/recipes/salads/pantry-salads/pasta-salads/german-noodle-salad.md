@@ -13,7 +13,7 @@ tags:
     - 140 g Sweetcorn, drained
     - 3 [Hardboiled Eggs](../../../eggs/hardboiled-eggs.md), cut into wedges
     - Dressing
-        - 250 g [Mayonnaise](../../../sauces/hollandaise/mayonnaise/index.md)
+        - 250 g [Mayonnaise](../../../sauces/emulsions/mayonnaise/index.md)
         - 100 g Sour Cream or Plain Yogurt
         - 2 t Mustard
         - 75 g Pickle Brine

@@ -28,7 +28,7 @@ tags:
     - 100 g Milk
     - 120 g Fresh Mozzarella, roughly cubed
     - 1 T Olive Oil
-    - 400 g [Tomato Sauce](../../sauces/tomato-sauce/index.md)
+    - 400 g [Tomato Sauce](../../sauces/tomato/index.md)
 
     !!! info "Makes about 15 meatballs."
 

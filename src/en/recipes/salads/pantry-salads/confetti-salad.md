@@ -10,7 +10,7 @@ tags:
     - 80 g Millet, dry, soaked 2 hours, drained
     - 80 g Bulgur, dry
     - Vegetable Stock
-    - 120 g [Cumin Vinaigrette](../../sauces/vinaigrette/cumin-vinaigrette.md)
+    - 120 g [Cumin Vinaigrette](../../sauces/vinaigrettes/cumin-vinaigrette.md)
     - 480 g Black Beans, canned, drained (2 cans)
     - 285 g Corn Kernels, canned, drained (1 can)
     - 160 g Green Peas, frozen

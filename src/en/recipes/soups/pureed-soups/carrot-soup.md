@@ -11,7 +11,7 @@
         - 1/2 t Medium-Grain Salt
         - 1 pinch Red Pepper Flakes
     - Lemon Tahini Sauce
-        - 45 g [Tahini Paste](../../sauces/tahini-paste.md)
+        - 45 g [Tahini Paste](../../seasonings/pastes/tahini-paste.md)
         - 30 g Lemon Juice
         - 1 pinch Medium-Grain Salt
         - 30 g Water

@@ -7,7 +7,7 @@ tags:
 
     - 500 g Dry Elbow Macaroni, cooked in well-salted water
     - Dressing
-        - 240 g [Mayonnaise](../../sauces/hollandaise/mayonnaise/index.md)
+        - 240 g [Mayonnaise](../../sauces/emulsions/mayonnaise/index.md)
         - 60 g White Vinegar
         - 2 T White Sugar
         - 2 T Dijon
