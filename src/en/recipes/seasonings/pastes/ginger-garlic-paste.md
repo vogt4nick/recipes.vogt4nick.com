@@ -1,7 +1,7 @@
 === "Ingredients"
 
-    - 100 g Ginger Root, peeled
-    - 100 g Garlic
+    - 100 g [Ginger Paste](ginger-paste.md)
+    - 100 g [Garlic Paste](garlic-paste.md)
     - 10 g Neutral Oil
 
 === "Directions"

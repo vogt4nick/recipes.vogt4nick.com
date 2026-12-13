@@ -4,7 +4,7 @@
     - 1 Onion, minced
     - 240 g Canned Tomato
     - 1 Fresh Green Chili, minced (optional)
-    - 15 g [Ginger Garlic Paste](../../sauces/ginger-garlic-paste.md)
+    - 15 g [Ginger Garlic Paste](../../seasonings/pastes/ginger-garlic-paste.md)
     - 2 Bay Leaves
     - 2 T Ghee or Neutral Oil
     - 1 t Cumin Seed
