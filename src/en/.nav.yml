@@ -3,3 +3,9 @@ sort:
   ignore_case: true
   by: title
   sections: mixed
+nav:
+  - index.md
+  - recipes
+  - menus.md
+  - ai
+  - tags.md
