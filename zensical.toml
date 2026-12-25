@@ -19,6 +19,7 @@ ludwinski_sister_pie = "Ludwinski, Lisa, and E. E. Berger. [*Sister Pie: The Rec
 "müller_walser_mein_erstes_kochbuch" ="Müller, Anna, and Olga Walser. [Mein Erstes Kochbuch: Mit Servierkunde und Nahrungsmittellehre.](https://www.amazon.de/Mein-erstes-Kochbuch-Servierkunde-Nahrungsmittellehre/dp/B0028S3CM0) Verlag E. DORNER Gmbh, 2017."
 "oberndorfer_knödel" ="Oberndorfer, Florian, and Zabert Sandmann. [*Knödel: Die Besten Klassischen Und Internationalen Knödelrezepte.*](https://www.amazon.de/dp/396584170X) München Zs, 2021."
 perelman_the_smitten_kitchen_cookbook = "Perelman, Deb. [*The Smitten Kitchen Cookbook*](https://www.amazon.com/dp/030759565X/). New York, NY: Alfred A. Knopf, 2017."
+ruhlman_ratio = "Ruhlman, Michael. [*Ratio: The Simple Codes Behind the Craft of Everyday Cooking*](https://www.amazon.com/dp/1416566112). New York, NY: Scribner, 2009."
 
 [project.validation]
 unused_footnotes = false

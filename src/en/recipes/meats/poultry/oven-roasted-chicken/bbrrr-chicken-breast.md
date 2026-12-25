@@ -2,6 +2,12 @@
 title: BBRRR chicken
 ---
 
+??? info "Pronounced with a [voiced bilabial trill](https://www.youtube.com/watch?v=0uGL-k_DyDY)."
+
+    BBRRR chicken is so named for the Brine-Brush-Rub-Roast-Rest method. Ideal for
+    green leaf salad, chicken salad, sandwiches, and anywhere you may substitute
+    rotisserie chicken.
+
 === "Ingredients"
 
     - 1000 g Salt Water, warm
@@ -31,14 +37,8 @@ title: BBRRR chicken
 
         Yes, brine the chicken by covering the bowl and refrigerating for up to 6 hours.
 
-??? info "Background"
-
-    Pronounced with a
-    [voiced bilabial trill](https://www.youtube.com/watch?v=0uGL-k_DyDY). BBRRR
-    chicken is so named for the Brine-Brush-Rub-Roast-Rest method. Ideal for green
-    leaf salad, chicken salad, sandwiches, and anywhere you may substitute
-    rotisserie chicken.
-
-[^1]: Martin, Ali.
+[^martin]: Martin, Ali.
     ["Baked Chicken Breasts."](https://www.gimmesomeoven.com/baked-chicken-breast/).
     *Gimme Some Oven.* 18 May 2015.
+
+[^ratio]: {{ cite.ruhlman_ratio }} 156-7.
